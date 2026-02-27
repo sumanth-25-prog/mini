@@ -1,0 +1,103 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.contact-section{
+    height: 100vh;
+}
+.heading{
+    width: 90%;
+    margin: auto;
+    padding: 60px 0;
+    text-align: center;
+}
+.heading>h1{
+    margin-bottom: 15px;
+
+}
+.heading>p{
+    color: gray;
+    margin-bottom: 40px;
+}
+/* contact boxes */
+
+.contact-box{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+.info-box{
+    border: 1px solid antiquewhite;
+    background-color: antiquewhite;
+    height: 150px;
+    width: 250px;
+    padding: 30px;
+    text-align: center;
+}
+.info-box>i{
+    color: green;
+    font-size: 50px;
+
+/* main-container */
+}
+.main-container{
+    display: flex;
+    justify-content: center;
+}
+iframe{
+    width: 80%;
+    margin: 20px;
+    margin-left: 30px;
+}
+.row{
+    margin: 30px;
+}
+.row>input, textarea{
+    margin-bottom: 40px;
+}
+.row>textarea{
+    height: 100px;
+    resize: none;
+}
+.row>button{
+    background-color: green;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+.row>button:hover{
+    background-color: lightgreen;
+}
+
+
+/* go green */
+.parent{
+    display: flex;
+    gap: 70px;
+    background-color: green;
+    color: white;
+    margin-top: 100px;
+}
+.a>p{
+    width: 200px;
+}
+.contact>i{
+    padding: 15px;
+}
+.subcription>p{
+    width: 200px;
+}
+.subcribe{
+    display: flex;
+    align-items: end;
+    font-size: 25PX;
+}
+.footer{
+    background-color: gray;
+    margin-bottom: 50px;
+    text-align: center;
+}
